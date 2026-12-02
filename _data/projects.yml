@@ -14,12 +14,10 @@
   year: 2026
   links: {}
   description: >-
-    A five-stage pipeline that turns a personal archive into an editable,
-    immersive memory: photogrammetry paired with Gaussian splats, a world
-    model built from 360° photography, LLM-directed 3D agents that enact a
-    typed memory, compositing into a head-mounted experience, and generative
-    synthesis trained only on the user's own media. Built on the 4 TB
-    Jefferson Drive Dataset and the design principles of TeleAbsence.
+    A simulation environment that turns a personal archive into an interactive,
+    physics based training enviornment for agents. Photogrammetry paired with Gaussian splats (based on memorys), LLM-directed 3D agents that enact a
+    typed memory, running simulations based on input and coaching from real participants. Built on the 4 TB
+    Jefferson Drive Dataset.
 
 - title: "Multisensory Spatial Memory: A Large-Scale, Synchronized Multi-Sensory Dataset of Embodied Interaction with Reconstructed Autobiographical Spaces"
   page: /projects/multisensory-spatial-memory/
@@ -48,11 +46,11 @@
   year: 2026
   links: {}
   description: >-
-    Semantic maps that encode not just what an object is but what it means to
-    the people who lived with it. Former occupants annotate a reconstructed
-    home in mixed reality; motion-captured avatars of the same people are then
+    Semantic maps typically encode what an object is, but not deeper meaning or what it means to
+    the people who lived with it. Former occupants of a hime annotate a reconstructed
+    home in mixed reality. Within the simulation, motion-captured avatars of the same people are then
     replayed through it to generate memory-conditioned navigation data for
-    domestic robots.
+    domestic, humanoid robots. By guiding humanoid robots from memory data of a real environment, we propose a human-robot interaction dynamic inspired by human experience.
 
 - title: "Robot Cinematography: A Boston Dynamics Spot Quadruped as a Generative Virtual Production Camera Platform"
   page: /projects/robot-cinematography/
@@ -82,8 +80,8 @@
   description: >-
     Documents the WaveForms installation at Emerson's Paramount Center, where
     Boston Dynamics Spot and Jibo performed inside real-time Stable Diffusion
-    virtual production alongside student-curated installations, and proposes
-    social robots as theatrical performers.
+    virtual production alongside student-curated installations. Proposes
+    social robots as theatrical performers and uses the theatre as a testing environment and simulation space for robot navigation and perception.
 
 - title: "The Jibo Trio: A Cappella Performance by Networked Social Robots"
   page: /projects/jibo-trio/
