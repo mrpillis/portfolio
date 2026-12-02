@@ -56,6 +56,7 @@
 
 - title: "Robot Cinematography: A Boston Dynamics Spot Quadruped as a Generative Virtual Production Camera Platform"
   page: /projects/robot-cinematography/
+  media: robot-cinematography.webp
   featured: true
   authors: "<b>Daniel Pillis</b>"
   affiliation: "Emerson College"
@@ -70,6 +71,7 @@
 
 - title: "Towards Performing Robotics: AI Theatre & Social Robots for Theatrical Virtual Production"
   page: /projects/performing-robotics/
+  media: performing-robotics.webp
   featured: true
   authors: "<b>Daniel Pillis</b>, Treyden Chiaravalloti, Jon Ferguson"
   affiliation: "Emerson College, MIT Media Lab"
