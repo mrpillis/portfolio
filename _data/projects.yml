@@ -128,10 +128,9 @@
   links:
     paper: https://ieeexplore.ieee.org/document/10972379
   description: >-
-    How immersive systems can preserve autobiographical memory by combining
-    tangible objects, 3D scans of real environments, and virtual artifacts
-    grounded in lived experience, supporting intergenerational memory sharing
-    and a form of telepresence across time.
+    Applications of the Jefferson Drive Dataset to preserve autobiographical memory by combining
+    tangible objects and virtual artifacts grounded in lived experience, to support intergenerational memory sharing and memory formation.
+  
 
 - title: "TeleAbsence: Visions of Afterlife Telepresence"
   page: /projects/teleabsence/
@@ -163,10 +162,10 @@
     paper: https://dspace.mit.edu/handle/1721.1/163137
     video: https://www.youtube.com/watch?v=jYrwAUo7rjw
   description: >-
-    Jibo deployed in college classrooms as both character and collaborator,
+    Jibo, a social robot from MIT, was deployed in college classrooms as both character and collaborator,
     helping students write, storyboard, and act in AI-generated films. The
-    study documents higher engagement, emotional bonding, and reduced anxiety
-    in AI-assisted creative learning.
+    study documents in progress research on the impact of social robots in education, showing higher engagement, emotional bonding, and reduced anxiety
+    in AI-assisted creative learning when paired with a social robot.
 
 - title: "Real-time Stable Diffusion for Virtual Production: Room-Scale Generative AI towards the Ultimate Display"
   page: /projects/virtual-production/
@@ -182,10 +181,8 @@
     article: https://www.media.mit.edu/galleries/best-presentation-at-the-generative-ai-for-design-workshop-2025/
     video: https://dac.siggraph.org/sparks/2025-03-ai-and-artistic-autonomy
   description: >-
-    Real-time Stable Diffusion inside TouchDesigner, driven onto a
-    high-resolution LED wall for dynamic virtual production. Case studies show
-    how generative AI accelerates set design, props, and storytelling for
-    in-camera VFX.
+    Real-time Stable Diffusion running off TouchDesigner on a high-resolution LED wall for dynamic virtual production. A short case study show
+    how generative AI accelerates set design, props, and storytelling for in-camera VFX. Winner of best presentation at MIT Media Lab.
 
 - title: "AI Comes Out of the Closet: Using AI-Generated Virtual Characters to Help Individuals Practice LGBTQIA+ Advocacy"
   media: ai-comes-out.gif
@@ -198,9 +195,7 @@
     website: https://www.dpillis.com/ai-comes-out
     paper: https://dl.acm.org/doi/10.1145/3640543.3645213
   description: >-
-    An online simulation in which LLM-driven, motion-captured virtual
-    characters hold conversations about LGBTQIA+ experiences, particularly
-    coming out. A study with 307 participants examines effects on empathy,
+    An online simulation in which LLM-driven, motion-captured virtual characters hold conversations about the experience of coming out LGBTQIA+. A study with 307 participants examines effects on empathy,
     confidence, and advocacy.
 
 - title: "AI Theatre: Interactive Conversational Interfaces with Virtual Agents Can Increase Confidence and Self-Efficacy in Devising Solutions for Interpersonal Conflict Scenarios"
@@ -215,8 +210,7 @@
   description: >-
     Inspired by Augusto Boal's theater as a tool for change, multi-agent
     conversations with AI-driven characters simulate interpersonal conflict so
-    people can rehearse resolution strategies. A 240-participant study showed
-    increased confidence and skill in managing conflict.
+    people can rehearse resolution strategies. A 240-participant study showed increased confidence and skill in managing conflict. An example of the impact of AI coaching agents.
 
 - title: "Human–Material Interaction for Expression, Performance, and Remembering"
   media: human-material.gif
