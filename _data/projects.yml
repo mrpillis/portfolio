@@ -62,10 +62,10 @@
   year: 2026
   links: {}
   description: >-
-    Spot as a spatially tracked camera platform driving real-time Stable
+    Boston Dynamic's Spot as a spatially tracked camera platform driving real-time Stable
     Diffusion on an LED volume, pairing a RED Komodo-X and stYpe RedSpy
     tracking with TouchDesigner so the quadruped becomes a creative partner in
-    generative virtual production.
+    generative virtual production. Spot sees his world and the world is made around him based on movement.
 
 - title: "Towards Performing Robotics: AI Theatre & Social Robots for Theatrical Virtual Production"
   page: /projects/performing-robotics/
@@ -80,8 +80,8 @@
   description: >-
     Documents the WaveForms installation at Emerson's Paramount Center, where
     Boston Dynamics Spot and Jibo performed inside real-time Stable Diffusion
-    virtual production alongside student-curated installations. Proposes
-    social robots as theatrical performers and uses the theatre as a testing environment and simulation space for robot navigation and perception.
+    virtual production. Proposes
+    social robots as theatrical performers and uses the theatre as a testing environment and simulation space for robot navigation, performance and perception.
 
 - title: "The Jibo Trio: A Cappella Performance by Networked Social Robots"
   page: /projects/jibo-trio/
@@ -208,8 +208,7 @@
   links:
     website: https://www.dpillis.com/ai-theatre
   description: >-
-    Inspired by Augusto Boal's theater as a tool for change, multi-agent
-    conversations with AI-driven characters simulate interpersonal conflict so
+    Inspired by Augusto Boal's theater as a tool for change, multi-agent conversations with AI-driven characters simulate interpersonal conflict so
     people can rehearse resolution strategies. A 240-participant study showed increased confidence and skill in managing conflict. An example of the impact of AI coaching agents.
 
 - title: "Human–Material Interaction for Expression, Performance, and Remembering"
@@ -359,7 +358,7 @@
     gesture-based narrative branching and embodied interaction with virtual
     agents.
 
-- title: "Nao Animation Programming"
+- title: "Nao Programming"
   media: nao.gif
   authors: "<b>Daniel Pillis</b>"
   affiliation: "Carnegie Mellon University, Robotics Institute"
@@ -367,8 +366,8 @@
   year: 2017
   links: {}
   description: >-
-    Physical AI animations for the Aldebaran Nao humanoid, staging scenarios
-    of engagement that imitate social-persuasion behaviors.
+    Animating the Aldebaran Nao humanoid, staging scenarios
+    of engagement to study social-persuasion behaviors.
 
 - title: "Depthkit Explorations"
   media: depthkit.gif
@@ -378,10 +377,9 @@
   year: 2023
   links: {}
   description: >-
-    Volumetric capture with Depthkit to reconstruct embodied presence in
+    Over 45 volumetric capture sequences have been assembled documenting two years of collaboration at Virginia Tech. Volumetric capture dataset with Depthkit to reconstruct embodied presence in
     architecturally complex spaces, producing stereo-compatible scenes for
-    real-time VR rendering, alongside a survey of photogrammetry, structured
-    light, LiDAR, and depth-sensing techniques.
+    real-time VR rendering.
 
 - title: "3D Scans"
   media: 3d-scans.gif
@@ -391,9 +389,7 @@
   year: 2019
   links: {}
   description: >-
-    High-resolution 360° scans of people and large objects using the
-    Lenscloud scanner's 120 synchronized cameras, processed through a custom
-    retopology pipeline into lightweight assets for AR/VR and fabrication.
+    High-resolution 360° scans of people and large objects using the Lenscloud scanner's 120 synchronized cameras, processed through a custom retopology pipeline into lightweight assets for AR/VR, digital fabrication.
 
 - title: "Steelcase Tracking"
   media: steelcase.gif
@@ -405,8 +401,7 @@
     website: https://www.dpillis.com/stealcase-study
     article: https://www.steelcase.com/education-featured-projects/
   description: >-
-    Multi-subject human–environment interaction analyzed with OpenPose,
-    triangulating each joint from a dozen synchronized camera streams.
+    Multi-subject human–environment interaction study analyzed with OpenPose, triangulating each joint from a dozen synchronized camera streams.
 
 - title: "Andy Warhola's Living Room"
   media: warhol.gif
@@ -418,9 +413,8 @@
     website: https://www.dpillis.com/andy-warhola-living
     article: https://www.warhol.org/exhibition/exposures-daniel-pillas-andy-warholas-living-room/
   description: >-
-    For the museum's "Exposures" series, a digitally fabricated 3D recreation
-    of Warhol's childhood home, reconstructed from his pastel drawing "Living
-    Room," archival photos, and family input.
+    3D digitlly fabricated 2.5D shapes extruded from a painting. For the museum's "Exposures" series, a digitally fabricated 3D recreation
+    of Warhol's childhood home, reconstructed from his pastel drawing "Living Room," archival photos, and family input.
 
 - title: "The Blue Plate Machine Stops"
   media: blue-plate.gif
@@ -431,9 +425,9 @@
   links:
     website: https://www.dpillis.com/the-blue-plate-machine-stops
   description: >-
-    A 3D environment assembled from public-domain CGI milestones (1963–1987),
-    navigated by hand gestures that are mapped onto Catmull's 1972 rendered
-    hand. A spatial narrative about digital isolation and communication.
+    A 3D environment assembled from public-domain CGI milestones (1963–1987).
+    Users hand gestures  are mapped onto a 3D reconstruction of Catmull's 1972 rendered
+    hand. Interact with the history of computer graphics with your hand.
 
 - title: "City of Lost Men"
   media: city-of-lost-men.gif
@@ -444,9 +438,8 @@
   links:
     website: https://www.dpillis.com/city-of-lostmen
   description: >-
-    The 820 cuts of a 1950 B-movie re-edit are isolated, looped, and arranged
-    in a panoramic grid. A camera inside a modified stage light feeds a
-    Pepper's Ghost setup so viewers re-edit the film in real time.
+    A dataset of cult film scenes. AI scene detection software processed 820 edits of a 1950 B-movie. Each edit is isolated, looped, and arranged
+    in a panoramic grid. A camera inside a modified stage light feeds a Pepper's Ghost setup so viewers re-edit the film in real time, composing the film from its scenes.
 
 - title: "sofDesk"
   media: sofdesk.gif
