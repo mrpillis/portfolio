@@ -30,7 +30,7 @@ scroll into view.
     bundle install
     bundle exec jekyll serve
 
-Then open http://localhost:4000/portfolio/ (matches `baseurl` in `_config.yml`).
+Then open http://localhost:4000/ (matches `baseurl` in `_config.yml`).
 
 ## Deploying
 

@@ -109,7 +109,7 @@
   venue: "IEEE ISMAR"
   year: 2026
   links:
-    website: https://www.dpillis.com/home/vision-simulations
+    website: https://archive.dpillis.com/home/vision-simulations
   description: >-
     Five real-time spatial-frequency filters applied to Varjo XR-3 pass-through
     video: high pass, low pass, edge enhancement, color inversion, and
@@ -158,7 +158,7 @@
   venue: "MIT AI & Education Conference"
   year: 2025
   links:
-    website: https://www.dpillis.com/return-of-the-jibo
+    website: https://archive.dpillis.com/return-of-the-jibo
     paper: https://dspace.mit.edu/handle/1721.1/163137
     video: https://www.youtube.com/watch?v=jYrwAUo7rjw
   description: >-
@@ -177,7 +177,7 @@
   year: 2025
   note: "Best Presentation"
   links:
-    website: https://www.dpillis.com/live-cinema-simulator
+    website: https://archive.dpillis.com/live-cinema-simulator
     article: https://www.media.mit.edu/galleries/best-presentation-at-the-generative-ai-for-design-workshop-2025/
     video: https://dac.siggraph.org/sparks/2025-03-ai-and-artistic-autonomy
   description: >-
@@ -192,7 +192,7 @@
   venue: "ACM IUI"
   year: 2024
   links:
-    website: https://www.dpillis.com/ai-comes-out
+    website: https://archive.dpillis.com/ai-comes-out
     paper: https://dl.acm.org/doi/10.1145/3640543.3645213
   description: >-
     An online simulation in which LLM-driven, motion-captured virtual characters hold conversations about the experience of coming out LGBTQIA+. A study with 307 participants examines effects on empathy,
@@ -206,7 +206,7 @@
   venue: "Manuscript submitted"
   year: 2024
   links:
-    website: https://www.dpillis.com/ai-theatre
+    website: https://archive.dpillis.com/ai-theatre
   description: >-
     Inspired by Augusto Boal's theater as a tool for change, multi-agent conversations with AI-driven characters simulate interpersonal conflict so
     people can rehearse resolution strategies. A 240-participant study showed increased confidence and skill in managing conflict. An example of the impact of AI coaching agents.
@@ -219,7 +219,7 @@
   venue: "CHI Workshop"
   year: 2023
   links:
-    website: https://www.dpillis.com/human-material-interaction
+    website: https://archive.dpillis.com/human-material-interaction
     paper: https://www.scribd.com/document/797644250/Human-MaterialInteractionforExpression-Performance-andRemembering
   description: >-
     An overview of Tangible Media Group work that makes digital information
@@ -234,7 +234,7 @@
   venue: "MIT Thesis"
   year: 2024
   links:
-    website: https://www.dpillis.com/220-jefferson-simulation
+    website: https://archive.dpillis.com/220-jefferson-simulation
     paper: https://dspace.mit.edu/handle/1721.1/157709
   description: >-
     Interaction with memory reconstructions of personal spaces using Gaussian
@@ -249,7 +249,7 @@
   venue: "Exhibition"
   year: 2025
   links:
-    website: https://www.dpillis.com/media-lab-metaverse
+    website: https://archive.dpillis.com/media-lab-metaverse
     slides: https://www.canva.com/design/DAGqn4WvEW8/UZoEQhZdme36zJW_QPMjzQ/view
   description: >-
     An online and augmented-reality archive of MIT Media Lab history built on
@@ -266,7 +266,7 @@
   venue: "Installation"
   year: 2023
   links:
-    website: https://www.dpillis.com/ambient-phonebooth
+    website: https://archive.dpillis.com/ambient-phonebooth
     paper: https://www.scribd.com/document/797644250/Human-MaterialInteractionforExpression-Performance-andRemembering
   description: >-
     The classic ambient-room interaction system rebuilt inside a phone booth.
@@ -280,7 +280,7 @@
   venue: "Installation"
   year: 2023
   links:
-    website: https://www.dpillis.com/ancestral-simulations
+    website: https://archive.dpillis.com/ancestral-simulations
     article: https://www.media.mit.edu/projects/ancestral-storytelling-movement-and-memory/overview/
   description: >-
     An interactive motion-capture installation using ancestral storytelling and
@@ -294,7 +294,7 @@
   venue: "Study"
   year: 2023
   links:
-    website: https://www.dpillis.com/ideo-simulation-room
+    website: https://archive.dpillis.com/ideo-simulation-room
     article: https://www.ideo.com/emtech-courageous-futures
   description: >-
     How immersive office design affects cognitive and emotional state.
@@ -309,7 +309,7 @@
   venue: "Installation"
   year: 2018
   links:
-    website: https://www.dpillis.com/virtual-newell
+    website: https://archive.dpillis.com/virtual-newell
   description: >-
     A full-scale recreation of the offices of Allen Newell and Herbert Simon,
     where 316,000 archival documents are integrated as augmented-reality
@@ -322,7 +322,7 @@
   venue: "Research"
   year: 2020
   links:
-    website: https://www.dpillis.com/dancing-plants
+    website: https://archive.dpillis.com/dancing-plants
     article: https://news.vt.edu/articles/2020/08/cals-sound-of-movement.html
   description: >-
     A multi-camera imaging system captures pepper plant growth under
@@ -337,7 +337,7 @@
   venue: "Exhibition"
   year: 2017
   links:
-    website: https://www.dpillis.com/ivan-sutherland-trojan-cockroach
+    website: https://archive.dpillis.com/ivan-sutherland-trojan-cockroach
     article: https://www.library.cmu.edu/about/news/2017-03/exhibit-trojan-cockroach
   description: >-
     A collaboration with Ivan Sutherland to recreate his historic walking
@@ -351,7 +351,7 @@
   venue: "Research"
   year: 2017
   links:
-    website: https://www.dpillis.com/motion-capture
+    website: https://archive.dpillis.com/motion-capture
   description: >-
     Experiments retargeting human movement onto 3D characters in VR and
     AI-driven scenes using optical, depth, and inertial tracking, including
@@ -398,7 +398,7 @@
   venue: "Research"
   year: 2019
   links:
-    website: https://www.dpillis.com/stealcase-study
+    website: https://archive.dpillis.com/stealcase-study
     article: https://www.steelcase.com/education-featured-projects/
   description: >-
     Multi-subject human–environment interaction study analyzed with OpenPose, triangulating each joint from a dozen synchronized camera streams.
@@ -410,7 +410,7 @@
   venue: "Exhibition"
   year: 2014
   links:
-    website: https://www.dpillis.com/andy-warhola-living
+    website: https://archive.dpillis.com/andy-warhola-living
     article: https://www.warhol.org/exhibition/exposures-daniel-pillas-andy-warholas-living-room/
   description: >-
     3D digitlly fabricated 2.5D shapes extruded from a painting. For the museum's "Exposures" series, a digitally fabricated 3D recreation
@@ -423,7 +423,7 @@
   venue: "Installation"
   year: 2016
   links:
-    website: https://www.dpillis.com/the-blue-plate-machine-stops
+    website: https://archive.dpillis.com/the-blue-plate-machine-stops
   description: >-
     A 3D environment assembled from public-domain CGI milestones (1963–1987).
     Users hand gestures  are mapped onto a 3D reconstruction of Catmull's 1972 rendered
@@ -436,7 +436,7 @@
   venue: "Installation"
   year: 2022
   links:
-    website: https://www.dpillis.com/city-of-lostmen
+    website: https://archive.dpillis.com/city-of-lostmen
   description: >-
     A dataset of cult film scenes. AI scene detection software processed 820 edits of a 1950 B-movie. Each edit is isolated, looped, and arranged
     in a panoramic grid. A camera inside a modified stage light feeds a Pepper's Ghost setup so viewers re-edit the film in real time, composing the film from its scenes.
@@ -448,7 +448,7 @@
   venue: "Prototype"
   year: 2023
   links:
-    website: https://www.dpillis.com/sofdesk
+    website: https://archive.dpillis.com/sofdesk
   description: >-
     A multisensory computer that uses scent as an interactive medium. Silicone
     scent pods release programmed aromas that guide relaxation and focus while
