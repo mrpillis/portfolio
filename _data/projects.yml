@@ -3,9 +3,11 @@
 # `media` is a filename in assets/media/ (.gif animates; .webp/.jpg/.png are stills).
 #   Omit `media` for entries without a clip yet. Make new GIFs with tools/convert-media.sh
 # Links: any of website, paper, code, video, slides, article
+# `pdf` / `poster`: site paths to PDFs in assets/papers/ (shown next to Project page)
 
 - title: "The Memory Machine: Immersive Reconstruction of Autobiographical Memory using Gaussian Splatting, World Models, and Interactive Agents"
   page: /projects/memory-machine/
+  pdf: /assets/papers/memory-machine.pdf
   media: memory-machine.webp
   featured: true
   authors: "<b>Daniel Pillis</b> et al."
@@ -21,6 +23,7 @@
 
 - title: "Multisensory Spatial Memory: A Large-Scale, Synchronized Multi-Sensory Dataset of Embodied Interaction with Reconstructed Autobiographical Spaces"
   page: /projects/multisensory-spatial-memory/
+  pdf: /assets/papers/multisensory-spatial-memory.pdf
   media: multisensory-spatial-memory.webp
   featured: true
   authors: "<b>Daniel Pillis</b> et al."
@@ -38,6 +41,7 @@
 
 - title: "Humanoids at Home: Autobiographical Semantic Maps for Humanoid Motion from Memory in a Reconstructed Domestic Environment"
   page: /projects/humanoids-at-home/
+  pdf: /assets/papers/humanoids-at-home.pdf
   media: humanoids-at-home.webp
   featured: true
   authors: "<b>Daniel Pillis</b> et al."
@@ -54,6 +58,7 @@
 
 - title: "Robot Cinematography: A Boston Dynamics Spot Quadruped as a Generative Virtual Production Camera Platform"
   page: /projects/robot-cinematography/
+  pdf: /assets/papers/robot-cinematography.pdf
   media: robot-cinematography.webp
   featured: true
   authors: "<b>Daniel Pillis</b>"
@@ -69,6 +74,7 @@
 
 - title: "Towards Performing Robotics: AI Theatre & Social Robots for Theatrical Virtual Production"
   page: /projects/performing-robotics/
+  pdf: /assets/papers/performing-robotics.pdf
   media: performing-robotics.webp
   featured: true
   authors: "<b>Daniel Pillis</b>, Treyden Chiaravalloti, Jon Ferguson"
@@ -85,6 +91,8 @@
 
 - title: "The Jibo Trio: A Cappella Performance by Networked Social Robots"
   page: /projects/jibo-trio/
+  pdf: /assets/papers/jibo-trio.pdf
+  poster: /assets/papers/jibo-trio-poster.pdf
   media: jibo-trio.webp
   featured: true
   authors: "<b>Daniel Pillis</b>, Jon Ferguson"
@@ -102,6 +110,7 @@
 
 - title: "Perceive More by Seeing Less: Immersive Vision Augmentation Systems to Support Vision Rehabilitation"
   page: /projects/perceive-more-by-seeing-less/
+  pdf: /assets/papers/perceive-more-by-seeing-less.pdf
   media: vision-augmentation.gif
   featured: true
   authors: "<b>Daniel Pillis</b>*, Cayden Pierce*, Seth Riskin, Yuriy Reznik, Ken Zolot, Pawan Sinha"

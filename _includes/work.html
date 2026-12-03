@@ -9,9 +9,11 @@
     <div class="venue">
       <span class="tag">{{ p.venue }} {{ p.year }}</span>{% if p.note %}{{ p.note }}, {% endif %}{{ p.affiliation }}
     </div>
-    {%- if p.page or p.links.size > 0 %}
+    {%- if p.page or p.pdf or p.links.size > 0 %}
     <div class="links">
       {%- if p.page %}<a href="{{ site.baseurl }}{{ p.page }}">Project page</a>{% endif %}
+      {%- if p.pdf %}<a href="{{ site.baseurl }}{{ p.pdf }}">PDF</a>{% endif %}
+      {%- if p.poster %}<a href="{{ site.baseurl }}{{ p.poster }}">Poster</a>{% endif %}
       {%- if p.links.website %}<a href="{{ p.links.website }}">{% if p.page %}More{% else %}Project page{% endif %}</a>{% endif %}
       {%- if p.links.paper %}<a href="{{ p.links.paper }}">Paper</a>{% endif %}
       {%- if p.links.code %}<a href="{{ p.links.code }}">Code</a>{% endif %}

@@ -78,8 +78,10 @@
           {%- if page.award %}<div class="is-size-5 publication-awards">{{ page.award }}</div>{% endif %}
 
           {%- assign l = page.links %}
-          {%- if l %}
+          {%- if l or page.pdf %}
           <div class="publication-links">
+            {%- if page.pdf %}<span class="link-block"><a href="{{ site.baseurl }}{{ page.pdf }}" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h8l6 6v14H6zM13 3.5V9h5.5zM8 13h8v1.5H8zm0 3h8v1.5H8z"/></svg></span><span>PDF</span></a></span>{% endif %}
+            {%- if page.poster %}<span class="link-block"><a href="{{ site.baseurl }}{{ page.poster }}" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24"><path d="M4 3h16v13H4zm2 2v9h12V5zm4 12h4v4h-4z"/></svg></span><span>Poster</span></a></span>{% endif %}
             {%- if l.paper %}<span class="link-block"><a href="{{ l.paper }}" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h8l6 6v14H6zM13 3.5V9h5.5zM8 13h8v1.5H8zm0 3h8v1.5H8z"/></svg></span><span>Paper</span></a></span>{% endif %}
             {%- if l.arxiv %}<span class="link-block"><a href="{{ l.arxiv }}" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h8l6 6v14H6zM13 3.5V9h5.5z"/></svg></span><span>arXiv</span></a></span>{% endif %}
             {%- if l.poster %}<span class="link-block"><a href="{{ l.poster }}" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24"><path d="M4 3h16v13H4zm2 2v9h12V5zm4 12h4v4h-4z"/></svg></span><span>Poster</span></a></span>{% endif %}
