@@ -11,7 +11,7 @@
   media: memory-machine.webp
   featured: true
   authors: "<b>Daniel Pillis</b> et al."
-  affiliation: "Emerson College, MIT Media Lab"
+  affiliation: "MIT Media Lab"
   venue: "IEEE ISMAR"
   year: 2026
   links: {}
@@ -27,7 +27,7 @@
   media: multisensory-spatial-memory.webp
   featured: true
   authors: "<b>Daniel Pillis</b> et al."
-  affiliation: "Emerson College, MIT Media Lab"
+  affiliation: "MIT Media Lab"
   venue: "CVPR Sense of Space Workshop"
   year: 2026
   note: "Denver, CO"
@@ -45,7 +45,7 @@
   media: humanoids-at-home.webp
   featured: true
   authors: "<b>Daniel Pillis</b> et al."
-  affiliation: "Emerson College"
+  affiliation: ""
   venue: "IROS SeMaNa Workshop"
   year: 2026
   links: {}
@@ -62,7 +62,7 @@
   media: robot-cinematography.webp
   featured: true
   authors: "<b>Daniel Pillis</b>"
-  affiliation: "Emerson College"
+  affiliation: ""
   venue: "RSS"
   year: 2026
   links: {}
@@ -78,13 +78,13 @@
   media: performing-robotics.webp
   featured: true
   authors: "<b>Daniel Pillis</b>, Treyden Chiaravalloti, Jon Ferguson"
-  affiliation: "Emerson College, MIT Media Lab"
+  affiliation: "MIT Media Lab"
   venue: "ICSR + ART"
   year: 2026
   note: "London"
   links: {}
   description: >-
-    Documents the WaveForms installation at Emerson's Paramount Center, where
+    Documents the WaveForms installation at the Paramount Center in Boston, where
     Boston Dynamics Spot and Jibo performed inside real-time Stable Diffusion
     virtual production. Proposes
     social robots as theatrical performers and uses the theatre as a testing environment and simulation space for robot navigation, performance and perception.
@@ -96,7 +96,7 @@
   media: jibo-trio.webp
   featured: true
   authors: "<b>Daniel Pillis</b>, Jon Ferguson"
-  affiliation: "Emerson College, MIT Media Lab"
+  affiliation: "MIT Media Lab"
   venue: "ICSR"
   year: 2026
   note: "London"
@@ -114,7 +114,7 @@
   media: vision-augmentation.gif
   featured: true
   authors: "<b>Daniel Pillis</b>*, Cayden Pierce*, Seth Riskin, Yuriy Reznik, Ken Zolot, Pawan Sinha"
-  affiliation: "Emerson College, MIT, Mentra"
+  affiliation: "MIT, Mentra"
   venue: "IEEE ISMAR"
   year: 2026
   links:
@@ -131,7 +131,7 @@
   media: teleabsence.gif
   featured: true
   authors: "<b>Daniel Pillis</b>"
-  affiliation: "Emerson College, MIT Media Lab"
+  affiliation: "MIT Media Lab"
   venue: "IEEE VR Workshop on Memory"
   year: 2025
   links:

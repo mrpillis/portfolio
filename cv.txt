@@ -1,0 +1,168 @@
+Daniel Pillis
+Curriculum Vitae
+https://www.dpillis.com/cv/  (PDF: https://www.dpillis.com/assets/cv/pillis-cv.pdf)
+
+Contact: pillis@mit.edu · dpillis.com · linkedin.com/in/pillis
+
+RESEARCH INTERESTS
+
+Interdisciplinary researcher, roboticist, cognitive scientist and computer scientist.
+Keywords: spatial memory, embodied AI, multisensory perception, world models, robotics.
+
+EDUCATION
+
+Massachusetts Institute of Technology, Cambridge, MA
+S.M., Media Arts & Sciences, MIT Media Lab
+
+- Thesis: Temporal Telepresence: Immersive Interfaces for TeleAbsence
+- Advisors: Pattie Maes, Danielle Wood, Alan Lightman. GPA: 4.8/5.0
+
+Carnegie Mellon University, Pittsburgh, PA
+M.F.A., Virtual Reality & Robotics, School of Art
+
+- Thesis: The Hidden Line Problem: Experiments in Simulating the Human Experience
+- Advisors: Jessica Hodgins, Chris Atkeson, Ivan Sutherland
+
+Rutgers University, New Brunswick, NJ
+B.A., Cognitive Science, Visual Art, Literature
+
+JOURNAL ARTICLES
+
+J1. H. Ishii, D. Pillis, P. Pataranutaporn, X. Xiao, H. Noh, L. Li, A. Algargoosh, J.-B. Labrune. TeleAbsence: A Vision of Past and Afterlife Telepresence. PRESENCE (MIT Press), vol. 34, 2025.
+
+CONFERENCE PAPERS
+
+C2. D. Pillis, C. Pierce, S. Riskin, Y. Reznik, K. Zolot, P. Sinha. Perceive More By Seeing Less: Vision Augmentation Systems. ACM SAP 2026. Also IEEE ISMAR-Adjunct 2026, IWDR Workshop.
+C1. D. Pillis*, P. Pataranutaporn*, P. Maes, M. Sra. AI Comes Out of the Closet: Using AI-Generated Virtual Characters to Help Individuals Practice LGBTQIA+ Advocacy. ACM IUI 2024.
+
+WORKSHOP PAPERS AND EXTENDED ABSTRACTS
+
+W9. D. Pillis, H. Ishii. Artificial Memory Machines: TeleAbsence, Gaussian Splatting, and Interactive AI Agents for Immersive Memory Design. IEEE ISMAR-Adjunct 2026, XRMemory Workshop.
+W8. D. Pillis. Humanoids at Home: Autobiographical Semantic Maps for Humanoid Motion from Memory in a Reconstructed Domestic Environment. IEEE/RSJ IROS 2026, SeMaNa Workshop. (Best Paper)
+W7. D. Pillis. Robot Cinematography: A Boston Dynamics Spot Quadruped as a Generative Virtual Production Camera Platform. RSS 2026, Embodied4Arts Workshop. Poster.
+W6. D. Pillis, T. Chiaravalloti, J. Ferguson. Towards Performing Robotics: Theatrical Staging of Social Robots. ICSR + Art 2026, CRAFT Workshop.
+W5. D. Pillis. Multisensory Spatial Memory: A Large-Scale, Synchronized Multi-Sensory Dataset of Embodied Interaction with Reconstructed Autobiographical Spaces. IEEE/CVF CVPR 2026, SoS Workshop.
+W4. D. Pillis, J. Ferguson. Return of the Jibo: Generative AI & Social Robots for Virtual Production Education. 2nd MIT AI & Education Summit, 2025.
+W3. D. Pillis, P. Cerner, M. Sawtell. Real-Time Stable Diffusion for Virtual Production: Room-Scale Generative AI Towards the Ultimate Display. DESAI 2025, MIT Media Lab. Extended abstract. (Best Presentation)
+W2. D. Pillis. Towards Temporal Telepresence & Multisensory Spatial Intelligence: Reconstructing the Human Experience through TeleAbsence. IEEE VRW 2025, XRMemory Workshop.
+W1. H. Ishii, O. Kilic Afsar, W. Babatain, C. Fang, J. Forman, S. Nicita, D. Pillis, L. Yang, J.-B. Labrune. Human-Material Interaction for Expression, Performance, and Remembering. ACM CHI 2023, Body x Materials Workshop. Position paper.
+
+OTHER PUBLICATIONS
+
+P1. D. Pillis*, P. Pataranutaporn*, P. Maes, M. Sra. AI Theatre: Interactive Conversational Interfaces with Virtual Agents Can Increase Confidence and Self-Efficacy in Devising Solutions for Interpersonal Conflict Scenarios. Under review, 2024.
+L1. D. Pillis. The Jibo Trio: A Cappella Performance by Networked Social Robots. IEEE/RSJ IROS 2026, late-breaking results poster.
+T2. D. Pillis. Temporal Telepresence: Immersive Interfaces for TeleAbsence. S.M. Thesis, MIT, 2024.
+T1. D. Pillis. The Hidden Line Problem: Experiments in Simulating the Human Experience. M.F.A. Thesis, Carnegie Mellon University, 2016.
+
+* Equal contribution
+
+RESEARCH EXPERIENCE
+
+Texas A&M University, Department of Visualization, College Station, TX
+Instructional Assistant Professor
+
+- Teach interactive artificial intelligence, robotics & virtual production
+
+MIT Media Lab, Tangible Media Group, Cambridge, MA
+Research Associate (Mentors: Hiroshi Ishii, Pattie Maes, Danielle Wood)
+
+- Gaussian splatting and digital twins for memory reconstruction; $40K funding [J1]
+- LLM-driven virtual characters for interpersonal conflict scenarios; online user study [C1]
+- Mixed-reality passthrough vision on Varjo XR-3, 90 fps; 200+ users at the MIT Museum [C2]
+- Pneumatic soft-robotic interfaces; $10K seed funding, led four-person team
+
+Academy Software Foundation
+Graduate Intern (Mentor: Wan Chun Alex Ma)
+
+- Overseen by researchers from ILM and Meta
+- MEL/Python tools relinking shaders and textures in Maya for large-scale 3D reconstructions
+
+Princeton University, Princeton, NJ
+Associate Professional Specialist
+
+- Multi-user online simulation of the Princeton University Art Museum with shared annotation
+- Remote VR curricula in Unity, C# and shaders; deployed Unity-ready mini-PC kits
+
+Virginia Tech, Institute for Creativity, Arts, and Technology, Blacksburg, VA
+Research Assistant Professor in Immersive Environments
+
+- Project lead, the Cube: $15M facility, 150-channel spatial audio, 360° projection
+- Multi-camera rig triangulating OpenPose 2D poses into 3D skeletons (Steelcase-sponsored)
+- Volumetric capture with calibrated depth cameras; two ICAT SEAD grants
+
+University of Maine, IMRC Center, Orono, ME
+Researcher-in-Residence
+
+- ARKit iOS prototypes in Unity; SoftBank NAO installations for an AI and Art course
+
+Gujarat Science Center, Ahmedabad, India
+Robotics Education Consultant
+
+Carnegie Mellon University, Robotics Institute, Pittsburgh, PA
+Research Associate (Mentor: Christopher Atkeson)
+
+- Simulation environment for robot behaviors from historic robot primitives
+- 3D-scanned a historic robotics collection into a dataset (IROS workshop)
+
+Carnegie Mellon University, Posner Center, Pittsburgh, PA
+Curatorial Fellow (Mentor: Ivan Sutherland)
+
+- Designed interactive walking robot design space and physics-based simulation
+- Year-long research project on walking robots, legged locomotion and active dynamic balance
+
+Carnegie Mellon University, School of Art / School of Computer Science
+Graduate Research Assistant
+
+- Motion capture pipelines; cloth, smoke and fire simulation (Maya, Blender, ZBrush)
+
+HONORS AND GRANTS
+
+- Best Paper, IROS SeMaNa Workshop
+- Best Presentation, DESAI, MIT Media Lab
+- MIT Seed Fund, $40,000, TeleAbsence; Council for the Arts at MIT (CAMIT) Grant
+- MIT DesignX Seed Funding, $10,000, SoftDesk
+- ICAT Major SEAD Grants: Dancing Plants; Chromatin Architecture
+- Steelcase Education Grant, Virginia Tech
+- CMU: Innovation with Impact Grant; Rembacher Chamber Music Award
+- CMU: Studio for Creative Inquiry Grant; Full Tuition Merit Scholarship
+- Public Art Scholarship, Rutgers University
+
+TEACHING
+
+- MIT Media Lab (GA): Tangible Interfaces; MAS.S61: The Metaverse
+- Princeton: Transformations in Engineering & the Arts; Storytelling (TA)
+- Virginia Tech: Immersive Virtual Environments for Art, Data, and Research
+- CMU (TA): Animation, Art & Technology; Character and Experimental Animation
+
+ADVISING AND MENTORING
+
+- Thesis committee: Minyu Chen
+- Virginia Tech: Nikita Shokhov (independent study); Mark Manual (M.S. thesis); Yao Xiao (M.S.)
+- Mentor: Harvard GSD Conflux Residency; Out in Tech (5 students); MIT MAS SOS (4 students); MIT Reality Hack
+
+INVITED TALKS AND PANELS
+
+- Keynote Panelist, 3D Data; Designing Animal Intelligence. PARALLAX, Microsoft NERD
+- Volumetric Visions. Frontiers Workshop, SIGGRAPH
+- Panelist, Building and Transitioning the Rainbow Affinity Group. ACM SIGGRAPH 365, SIGGRAPH
+- Lightning Talks: IROS; IJCAI-ECAI; ICSR + Art
+- The Augmented Self. HarvardXR, Harvard Graduate School of Design
+- Real-Time Stable Diffusion for Virtual Production. SPARKS, ACM SIGGRAPH
+- Panelist, Spatial Computing & Immersive Storytelling. MIT AI Film Hack Summit
+- AI Comes Out of the Closet: HubSpot; ACM SIGGRAPH Village, SIGGRAPH
+- Hosted by Mark Billinghurst; Danielle Wood, MIT Media Lab
+- Earlier: SIGGRAPH; SIGGRAPH Asia; HPG; Harvard; Michigan; Princeton; Cooper Union; UCLA; Columbia; IROS
+
+SKILLS
+
+- Python, C#, JavaScript, shaders; PyTorch; LLM agents, Stable Diffusion, OpenPose, Gaussian splatting
+- Robotics: ROS; reinforcement learning (policy training in simulation); Spot, Jibo, NAO, Arduino
+- Unity, Unreal Engine, TouchDesigner; Quest, HoloLens, Varjo XR-3
+
+SERVICE
+
+ACM SIGGRAPH Diversity, Equity and Inclusion Committee; Member, ACM and ACM SIGGRAPH
+
+PRESS
+
+Berkeley Beacon; MIT News; Post-Gazette, TribLive; Virginia Tech News, The Virginian-Pilot; Vice Creators, Digital Trends

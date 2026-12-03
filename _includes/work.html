@@ -7,7 +7,7 @@
     <h3>{% if p.page %}<a href="{{ site.baseurl }}{{ p.page }}" style="color:inherit">{{ p.title }}</a>{% elsif p.links.website %}<a href="{{ p.links.website }}" style="color:inherit">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
     <div class="authors">{{ p.authors }}</div>
     <div class="venue">
-      <span class="tag">{{ p.venue }} {{ p.year }}</span>{% if p.note %}{{ p.note }}, {% endif %}{{ p.affiliation }}
+      <span class="tag">{{ p.venue }} {{ p.year }}</span>{% if p.note %}{{ p.note }}{% if p.affiliation != "" %}, {% endif %}{% endif %}{{ p.affiliation }}
     </div>
     {%- if p.page or p.pdf or p.links.size > 0 %}
     <div class="links">
