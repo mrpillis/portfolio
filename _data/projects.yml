@@ -5,40 +5,6 @@
 # Links: any of website, paper, code, video, slides, article
 # `pdf` / `poster`: site paths to PDFs in assets/papers/ (shown next to Project page)
 
-- title: "The Memory Machine: Immersive Reconstruction of Autobiographical Memory using Gaussian Splatting, World Models, and Interactive Agents"
-  page: /projects/memory-machine/
-  pdf: /assets/papers/memory-machine.pdf
-  media: memory-machine.webp
-  featured: true
-  authors: "<b>Daniel Pillis</b> et al."
-  affiliation: "MIT Media Lab"
-  venue: "IEEE ISMAR"
-  year: 2026
-  links: {}
-  description: >-
-    A simulation environment that turns a personal archive into an interactive,
-    physics based training enviornment for agents. Photogrammetry paired with Gaussian splats (based on memorys), LLM-directed 3D agents that enact a
-    typed memory, running simulations based on input and coaching from real participants. Built on the 4 TB
-    Jefferson Drive Dataset.
-
-- title: "Multisensory Spatial Memory: A Large-Scale, Synchronized Multi-Sensory Dataset of Embodied Interaction with Reconstructed Autobiographical Spaces"
-  page: /projects/multisensory-spatial-memory/
-  pdf: /assets/papers/multisensory-spatial-memory.pdf
-  media: multisensory-spatial-memory.webp
-  featured: true
-  authors: "<b>Daniel Pillis</b> et al."
-  affiliation: "MIT Media Lab"
-  venue: "CVPR Sense of Space Workshop"
-  year: 2026
-  note: "Denver, CO"
-  links: {}
-  description: >-
-    The Jefferson Drive Dataset: 18 rooms across four floors, 800+ individually
-    scanned objects, 5,886 analog photographs, and 40+ hours of digitized 8mm
-    and 16mm film from one home occupied for five decades, with synchronized
-    gaze, pose, audio, touch, and narration from 18 former occupants revisiting
-    it in mixed reality.
-
 - title: "Humanoids at Home: Autobiographical Semantic Maps for Humanoid Motion from Memory in a Reconstructed Domestic Environment"
   page: /projects/humanoids-at-home/
   pdf: /assets/papers/humanoids-at-home.pdf
@@ -295,21 +261,6 @@
     An interactive motion-capture installation using ancestral storytelling and
     Haitian folklore dance to explore "ancestor simulations." Participants
     layer movement and memory over recorded rituals via a Kinect Azure.
-
-- title: "IDEO Emerging Technologies: Immersive Office Study"
-  media: ideo.gif
-  authors: "<b>Daniel Pillis</b>"
-  affiliation: "MIT Media Lab, IDEO"
-  venue: "Study"
-  year: 2023
-  links:
-    website: https://archive.dpillis.com/ideo-simulation-room
-    article: https://www.ideo.com/emtech-courageous-futures
-  description: >-
-    How immersive office design affects cognitive and emotional state.
-    Participants read in VR across seated, reclined, and standing postures
-    inside projection-mapped interiors at IDEO whose light, visuals, scent, and
-    sound adapt in real time.
 
 - title: "Virtual Newell Simon Simulation"
   media: virtual-newell.gif
