@@ -59,7 +59,7 @@
   page: /projects/jibo-trio/
   pdf: /assets/papers/jibo-trio.pdf
   poster: /assets/papers/jibo-trio-poster.pdf
-  media: jibo-trio.webp
+  media: jibo-trio-london.gif
   featured: true
   authors: "<b>Daniel Pillis</b>, Jon Ferguson"
   affiliation: "MIT Media Lab"
@@ -276,7 +276,7 @@
     objects into a physical set.
 
 - title: "Plant Sonification: Capturing and Translating Pepper Plant Growth into Sound"
-  media: plant-sonification.gif
+  media: plant-sonification-growth.gif
   authors: "<b>Daniel Pillis</b>, Jia-Bin Huang, Bingyu Zhao"
   affiliation: "Virginia Tech, ICAT"
   venue: "Research"
