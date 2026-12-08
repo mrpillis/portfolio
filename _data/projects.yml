@@ -373,8 +373,8 @@
     website: https://archive.dpillis.com/andy-warhola-living
     article: https://www.warhol.org/exhibition/exposures-daniel-pillas-andy-warholas-living-room/
   description: >-
-    3D digitlly fabricated 2.5D shapes extruded from a painting. For the museum's "Exposures" series, a digitally fabricated 3D recreation
-    of Warhol's childhood home, reconstructed from his pastel drawing "Living Room," archival photos, and family input.
+    3D digitally fabricated 2.5D shapes extruded from a painting using CNC routing. Fabricated 3D recreation
+    of Warhol's childhood home, reconstructed from his pastel drawing "Living Room," archival photos, and family input. Grayscale images of paintings extruded into 3D shapes, processsed as G code, CNC routed and fabricated into shapes from the original pastel drawings.
 
 - title: "The Blue Plate Machine Stops"
   media: blue-plate.gif
