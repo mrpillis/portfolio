@@ -1,9 +1,36 @@
----
-permalink: /404.html
-layout: default
-title: Page not found
----
-<section class="notfound">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting… | D. Pillis</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      // Paths that belong to the new site: a real 404 there should stay a 404.
+      var newSitePrefixes = ["/projects/", "/cv/", "/assets/"];
+      for (var i = 0; i < newSitePrefixes.length; i++) {
+        if (path.indexOf(newSitePrefixes[i]) === 0) return;
+      }
+      // Everything else is an old page that now lives on the archive site.
+      var target = "https://archive.dpillis.com" +
+        path.replace(/\/+$/, "") +
+        window.location.search +
+        window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 36rem; margin: 20vh auto; padding: 0 1.5rem; line-height: 1.5; }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
   <h1>Page not found</h1>
-  <p>That page doesn't exist. <a href="{{ site.baseurl }}/">Back to the front page.</a></p>
-</section>
+  <p>This page may have moved to the <a id="archive-link" href="https://archive.dpillis.com">archive site</a>, or you can return to the <a href="/">homepage</a>.</p>
+  <script>
+    document.getElementById("archive-link").href =
+      "https://archive.dpillis.com" + window.location.pathname.replace(/\/+$/, "");
+  </script>
+</body>
+</html>
