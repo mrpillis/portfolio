@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Education &amp; Experience</title>
+<meta name="claude:search" content="A personal academic CV section listing Education and Experience as a vertical stack of cards. Each card shows an institution logo on top, then the institution name, the degree or role, and an italic date range. Styled like an al-folio / academic GitHub homepage. Light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* Layout: single column of logo-topped cards, centered, max 720px. */
+:root{
+  --bg:#f4f5f7; --card:#ffffff; --border:#e4e6eb; --shadow:rgba(16,24,40,.06);
+  --ink:#1f2328; --muted:#667085; --accent:#4f46e5;
+  --display:"Helvetica Neue",Arial,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+:root:not([data-theme="light"]){@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1115;--card:#171a21;--border:#262b36;--shadow:rgba(0,0,0,.4);
+  --ink:#e8eaed;--muted:#9aa4b2;--accent:#8b85ff;color-scheme:dark;}
+}}
+:root[data-theme="dark"]{--bg:#0f1115;--card:#171a21;--border:#262b36;--shadow:rgba(0,0,0,.4);
+  --ink:#e8eaed;--muted:#9aa4b2;--accent:#8b85ff;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);
+  line-height:1.5;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:720px;margin:0 auto;padding:48px 16px 64px;}
+h2.section{font-family:var(--display);font-size:34px;font-weight:800;letter-spacing:-.01em;
+  margin:40px 0 20px;}
+h2.section:first-child{margin-top:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+/* Card shared rules */
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;
+  box-shadow:0 1px 3px var(--shadow);padding:30px 28px;margin-bottom:22px;}
+.logo{display:flex;align-items:center;justify-content:center;min-height:84px;margin-bottom:20px;}
+.logo img{max-height:76px;max-width:70%;object-fit:contain;}
+/* Text wordmark fallback, used until you drop in a real logo image */
+.wordmark{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:.02em;
+  color:var(--ink);text-align:center;}
+.inst{font-weight:700;font-size:17px;color:var(--accent);margin:0;}
+.dept{font-size:16px;color:var(--accent);margin:2px 0 0;}
+.role{font-size:16px;color:var(--ink);margin:2px 0 0;}
+.sub{font-size:15px;color:var(--ink);margin:2px 0 0;}
+.dates{font-size:14px;color:var(--muted);font-style:italic;margin:8px 0 0;}
+</style>
+
+<h2 class="section">Education</h2>
+
+<!--
+  TO ADD A REAL LOGO: replace the <div class="wordmark">…</div> inside .logo
+  with:  <img src="assets/logos/mit.svg" alt="MIT">
+  Put logo files (SVG or PNG, transparent background) in an assets/logos/ folder.
+-->
+<div class="card">
+  <div class="logo"><div class="wordmark">MIT</div></div>
+  <p class="inst">Massachusetts Institute of Technology</p>
+  <p class="dept">Media Lab &middot; Media Arts and Sciences</p>
+  <p class="role">Master of Science (S.M.)</p>
+  <p class="sub">Advised by Pattie Maes and Hiroshi Ishii</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">CMU</div></div>
+  <p class="inst">Carnegie Mellon University</p>
+  <p class="dept">School of Art</p>
+  <p class="role">Master of Fine Arts (M.F.A.)</p>
+  <p class="sub">Mentored by Jessica Hodgins, Chris Atkeson, and Ivan Sutherland</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<!-- Undergraduate: fill in or delete this card -->
+<div class="card">
+  <div class="logo"><div class="wordmark">B.A.</div></div>
+  <p class="inst">[Undergraduate institution]</p>
+  <p class="dept">[Department]</p>
+  <p class="role">[Bachelor's degree]</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<h2 class="section">Experience</h2>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">Emerson</div></div>
+  <p class="inst">Emerson College</p>
+  <p class="role">Visiting Assistant Professor of Virtual Production</p>
+  <p class="dates">20XX &ndash; Present</p>
+</div>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">TAMU</div></div>
+  <p class="inst">Texas A&amp;M University</p>
+  <p class="dept">Department of Visualization</p>
+  <p class="role">Visiting Lecturer</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">Princeton</div></div>
+  <p class="inst">Princeton University</p>
+  <p class="dept">Council on Science and Technology</p>
+  <p class="role">Assistant Director, StudioLab Initiatives (Associate Professional Specialist)</p>
+  <p class="dates">July 2020 &ndash; 2021</p>
+</div>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">Virginia Tech</div></div>
+  <p class="inst">Virginia Tech</p>
+  <p class="dept">Institute for Creativity, Arts, and Technology</p>
+  <p class="role">Research Assistant Professor</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">MIT</div></div>
+  <p class="inst">MIT Media Lab</p>
+  <p class="role">Research Associate</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<div class="card">
+  <div class="logo"><div class="wordmark">CMU</div></div>
+  <p class="inst">Carnegie Mellon University</p>
+  <p class="dept">Robotics Institute</p>
+  <p class="role">Research Assistant</p>
+  <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+</div>
+</body>
+</html>
