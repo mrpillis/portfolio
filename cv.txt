@@ -9,6 +9,12 @@ RESEARCH INTERESTS
 Interdisciplinary researcher, roboticist, cognitive scientist and computer scientist.
 Keywords: spatial memory, embodied AI, multisensory perception, world models, robotics.
 
+TECHNICAL SKILLS
+
+Languages & Tools: Python, C++, MATLAB, ROS2, IsaacSim, MuJoCo, PyTorch, Gazebo, NumPy, Git, Linux, Bash
+Robotics & AI: Navigation, State Estimation, Factor Graphs, Kinematics, Dynamics, Controls, Reinforcement Learning, Computer Vision, YOLO
+Design & Manufacturing: SolidWorks, Fusion, AutoCAD, FEA, 3D Printing, CNC, Plasma Cutting, Soldering, Welding
+
 EDUCATION
 
 Massachusetts Institute of Technology, Cambridge, MA
