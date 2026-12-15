@@ -62,6 +62,14 @@
     .intro p { font-size: 1.08rem; }
     .intro .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-weight: 500; }
     .intro img { width: 100%; border-radius: 6px; }
+    .social-icons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .social-icons a { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 9px; background: #222; color: #fff; transition: background .15s, transform .15s; }
+    .social-icons a:hover { background: var(--link); transform: translateY(-1px); text-decoration: none; }
+    .social-icons svg { width: 24px; height: 24px; fill: currentColor; }
+    .site-footer .social-icons { margin-top: 0; gap: 8px; }
+    .site-footer .social-icons a { width: 30px; height: 30px; border-radius: 7px; color: #fff; }
+    .site-footer { align-items: center; }
+    .site-footer .social-icons svg { width: 17px; height: 17px; }
 
     /* Work rows -------------------------------------------------------- */
     .work { display: grid; grid-template-columns: var(--thumb) 1fr; gap: 22px 28px; padding: 22px 0; border-top: 1px solid var(--rule); align-items: start; }
@@ -145,7 +153,8 @@
 
     <footer class="site-footer">
       <span>© {{ site.time | date: "%Y" }} Daniel Pillis</span>
-      <span><a href="{{ site.links.website }}">archive.dpillis.com</a> · <a href="{{ site.links.github }}">GitHub</a> · <a href="{{ site.links.linkedin }}">LinkedIn</a></span>
+      <span><a href="{{ site.links.website }}">archive.dpillis.com</a></span>
+      {% include social-icons.html %}
     </footer>
   </div>
 
