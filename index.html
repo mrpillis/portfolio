@@ -59,6 +59,25 @@ layout: default
 
 <section id="talks">
   <h2>Talks</h2>
+  <style>
+  .talk-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin:0 0 28px}
+  .talk-videos .video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
+  .talk-videos iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .talk-videos p{margin:10px 0 0;line-height:1.4}
+  .talk-videos .venue{opacity:.65;margin-top:2px}
+  </style>
+  <div class="talk-videos">
+    <div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/jYrwAUo7rjw" title="Return of the Jibo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p><strong>Return of the Jibo: Generative AI &amp; Social Robots for Virtual Production Education</strong></p>
+      <p class="venue">MIT AI &amp; Education Conference, MIT Media Lab, 2025</p>
+    </div>
+    <div>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eGfX1iWzkh0" title="Diversity in High-Performance Graphics" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p><strong>Diversity in High-Performance Graphics (panel)</strong></p>
+      <p class="venue">High-Performance Graphics 2021. Full Day 1 stream; the panel starts at 11:40 PDT.</p>
+    </div>
+  </div>
   <ul class="dated fold" data-collapsed="true" data-show="8">
     {%- for n in site.data.talks %}
     <li><time>{{ n.year }}</time><span>{{ n.text }}</span></li>
