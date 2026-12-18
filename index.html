@@ -124,27 +124,54 @@ layout: default
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
+  <h2>Education &amp; Experience</h2>
   <style>
-  .xp{list-style:none;margin:0;padding:0}
-  .xp li{padding:14px 0;border-bottom:1px solid rgba(127,127,127,.25)}
-  .xp li:last-child{border-bottom:0}
-  .xp .sub{opacity:.6;margin-top:2px}
+  .edx{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-bottom:28px}
+  .edx .card{border:1px solid rgba(127,127,127,.25);border-radius:14px;padding:24px 22px}
+  .edx .logo{height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .edx .logo img{max-height:64px;max-width:75%;object-fit:contain}
+  .edx .logo span{font-weight:800;font-size:26px;letter-spacing:.02em}
+  .edx .logo img+span{display:none}
+  .edx p{margin:0;line-height:1.4}
+  .edx .inst{font-weight:700}
+  .edx .sub{opacity:.65;margin-top:3px}
+  .edx .dates{opacity:.65;font-style:italic;margin-top:8px}
+  .edx-h{font-size:1.1em;margin:8px 0 14px}
   </style>
-  <ul class="xp">
-    <li><strong>Emerson College</strong>, Visiting Assistant Professor of Virtual Production, 2024&ndash;present
-      <div class="sub">Director, Human Interaction Simulation Lab</div></li>
-    <li><strong>Texas A&amp;M University</strong>, Visiting Lecturer
-      <div class="sub">Department of Visualization</div></li>
-    <li><strong>MIT Media Lab</strong>, Research Associate, 2022&ndash;2024
-      <div class="sub">Tangible Media Group, with Hiroshi Ishii</div></li>
-    <li><strong>Princeton University</strong>, Assistant Director, StudioLab Initiatives, 2020&ndash;2021
-      <div class="sub">Council on Science and Technology</div></li>
-    <li><strong>Virginia Tech</strong>, Research Assistant Professor of Immersive Environments, 2018&ndash;2020
-      <div class="sub">Institute for Creativity, Arts, and Technology</div></li>
-    <li><strong>Carnegie Mellon University</strong>, Research Associate, 2016&ndash;2018
-      <div class="sub">Robotics Institute, with Chris Atkeson</div></li>
-  </ul>
+
+  <h3 class="edx-h">Education</h3>
+  <div class="edx">
+    <div class="card"><div class="logo"><img src="/assets/logos/mit.png" alt="MIT" onerror="this.remove()"><span>MIT</span></div>
+      <p class="inst">MIT Media Lab</p><p>M.S., Media Arts &amp; Sciences</p>
+      <p class="sub">Advisors: Pattie Maes, Hiroshi Ishii, Danielle Wood, Alan Lightman</p><p class="dates">2024</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/cmu.png" alt="Carnegie Mellon" onerror="this.remove()"><span>CMU</span></div>
+      <p class="inst">Carnegie Mellon University</p><p>M.F.A., School of Art</p>
+      <p class="sub">Advisors: Jessica Hodgins, Chris Atkeson, Ivan Sutherland</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/rutgers.png" alt="Rutgers" onerror="this.remove()"><span>Rutgers</span></div>
+      <p class="inst">Rutgers University</p><p>B.A., Cognitive Science, Visual Art &amp; Literature</p></div>
+  </div>
+
+  <h3 class="edx-h">Experience</h3>
+  <div class="edx">
+    <div class="card"><div class="logo"><img src="/assets/logos/emerson.png" alt="Emerson College" onerror="this.remove()"><span>Emerson</span></div>
+      <p class="inst">Emerson College</p><p>Visiting Assistant Professor of Virtual Production</p>
+      <p class="sub">Director, Human Interaction Simulation Lab</p><p class="dates">2024 &ndash; present</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/tamu.png" alt="Texas A&amp;M" onerror="this.remove()"><span>TAMU</span></div>
+      <p class="inst">Texas A&amp;M University</p><p>Visiting Lecturer</p>
+      <p class="sub">Department of Visualization</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/mit.png" alt="MIT" onerror="this.remove()"><span>MIT</span></div>
+      <p class="inst">MIT Media Lab</p><p>Research Associate</p>
+      <p class="sub">Tangible Media Group</p><p class="dates">2022 &ndash; 2024</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/princeton.png" alt="Princeton" onerror="this.remove()"><span>Princeton</span></div>
+      <p class="inst">Princeton University</p><p>Assistant Director, StudioLab Initiatives</p>
+      <p class="sub">Council on Science and Technology</p><p class="dates">2020 &ndash; 2021</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/vt.png" alt="Virginia Tech" onerror="this.remove()"><span>Virginia Tech</span></div>
+      <p class="inst">Virginia Tech</p><p>Research Assistant Professor</p>
+      <p class="sub">Institute for Creativity, Arts, and Technology</p><p class="dates">2018 &ndash; 2020</p></div>
+    <div class="card"><div class="logo"><img src="/assets/logos/cmu.png" alt="Carnegie Mellon" onerror="this.remove()"><span>CMU</span></div>
+      <p class="inst">Carnegie Mellon University</p><p>Research Associate</p>
+      <p class="sub">Robotics Institute</p><p class="dates">2016 &ndash; 2018</p></div>
+  </div>
 </section>
 
 <section id="bio" class="bio">
