@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Education &amp; Experience</title>
-<meta name="claude:search" content="A personal academic CV section listing Education and Experience as a vertical stack of cards. Each card shows an institution logo on top, then the institution name, the degree or role, and an italic date range. Styled like an al-folio / academic GitHub homepage. Light and dark themes.">
+<meta name="claude:search" content="A personal academic CV section listing Education and Experience as a vertical stack of cards. Each card shows an institution logo on top, then the institution name, the degree or role, and an italic date range. A Talks and Lectures section embeds recorded talks as YouTube players. Styled like an al-folio / academic GitHub homepage. Light and dark themes.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 /* Layout: single column of logo-topped cards, centered, max 720px. */
@@ -128,6 +128,49 @@ h2.section:first-child{margin-top:0}
   <p class="dept">Robotics Institute</p>
   <p class="role">Research Assistant</p>
   <p class="dates">20XX &ndash; 20XX</p>
+</div>
+
+<style>
+/* Talks: cards with an embedded YouTube player on top */
+.talk{padding:0;overflow:hidden;}
+.player{position:relative;aspect-ratio:16/9;background:#000;}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.talk .meta{padding:22px 28px 26px;}
+.talk .inst a{color:inherit;text-decoration:none;}
+.talk .inst a:hover{text-decoration:underline;}
+.note{font-size:14px;color:var(--muted);margin:6px 0 0;}
+</style>
+
+<h2 class="section">Talks &amp; Lectures</h2>
+
+<!--
+  TO ADD A TALK: copy one <div class="card talk"> block and change
+  the video ID in the iframe src (the part after watch?v= in a YouTube link),
+  the link, the title, the venue and the date.
+-->
+<div class="card talk">
+  <div class="player">
+    <iframe src="https://www.youtube-nocookie.com/embed/jYrwAUo7rjw" title="Return of the Jibo" loading="lazy"
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <div class="meta">
+    <p class="inst"><a href="https://www.youtube.com/watch?v=jYrwAUo7rjw" target="_blank" rel="noopener">Return of the Jibo: Generative AI &amp; Social Robots for Virtual Production Education</a></p>
+    <p class="role">MIT AI &amp; Education Conference, MIT Media Lab</p>
+    <p class="dates">2025</p>
+  </div>
+</div>
+
+<div class="card talk">
+  <div class="player">
+    <iframe src="https://www.youtube-nocookie.com/embed/eGfX1iWzkh0" title="Diversity in High-Performance Graphics" loading="lazy"
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <div class="meta">
+    <p class="inst"><a href="https://youtu.be/eGfX1iWzkh0" target="_blank" rel="noopener">Diversity in High-Performance Graphics (panel)</a></p>
+    <p class="role">High-Performance Graphics 2021, ACM / Eurographics</p>
+    <p class="dates">July 6, 2021</p>
+    <p class="note">Full Day 1 livestream; the panel ran 11:40&ndash;13:40 PDT.</p>
+  </div>
 </div>
 
 </div>
