@@ -9,7 +9,7 @@ google_analytics: G-E00L9PT3V9  # remove this line to drop analytics
 wix_links:
   - { label: "Full bio", url: "https://archive.dpillis.com/bio" }
   - { label: "Teaching portfolio", url: "https://archive.dpillis.com/courses" }
-  - { label: "Visual portfolio", url: "https://archive.dpillis.com/" }
+  - { label: "Visual portfolio", url: "https://archive.dpillis.com/visual-portfolio" }
 
 links:
   email: mailto:pillis@mit.edu  
